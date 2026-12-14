@@ -1,12 +1,12 @@
 # Presto Cloud – Inserción masiva de datos (C#)
 
-Herramienta de línea de comandos en **C#** que muestra cómo realizar una **inserción masiva de registros** en **Presto Cloud** utilizando la **Presto Web API**.
+Herramienta de línea de comandos en **C#** que muestra cómo realizar una **inserción masiva de registros** en **Presto Cloud** utilizando el **Web API de Presto**.
 
 Está construida sobre el esqueleto [PrestoCloud-client-base](https://github.com/RIB-Presto/PrestoCloud-client-base) y sirve como ejemplo práctico para cargar grandes volúmenes de datos en una obra con una sola llamada.
 
 ---
 
-# 🔄 Funcionamiento
+# Funcionamiento
 
 1. **Crea una obra nueva** en el servidor con el nombre `Nueva Obra <marca de tiempo>.Presto`.
 2. **Inicia sesión** en Presto Cloud con las credenciales indicadas.
@@ -23,11 +23,11 @@ El número de registros se controla con la constante `MaxComInsertions` en `Pres
 
 ---
 
-# ⚙️ Parámetros de línea de comandos
+# Parámetros de línea de comandos
 
 | Parámetro | Nombre largo | Descripción                 |
 | --------- | ------------ | --------------------------- |
-| `-s`      | `--server`   | URL de la Web API           |
+| `-s`      | `--server`   | URL del Web API           |
 | `-i`      | `--instance` | Instancia de Presto Cloud   |
 | `-u`      | `--user`     | Usuario de Presto Cloud     |
 | `-p`      | `--password` | Contraseña del usuario      |
@@ -41,7 +41,7 @@ PrestoCloud-massive-insertion.exe -s URL/webapi -i INSTANCIA -u USUARIO -p CONTR
 
 ---
 
-# 🚀 Uso
+# Uso
 
 1. Clonar el repositorio:
 
@@ -62,7 +62,7 @@ PrestoCloud-massive-insertion.exe -s URL/webapi -i INSTANCIA -u USUARIO -p CONTR
 
 ---
 
-# 🧩 Adaptarlo a otros usos
+# Adaptarlo a otros usos
 
 * Cambiar la tabla de destino en `new DataBaseOpInsert("Conceptos")`.
 * Añadir o modificar campos con `AddFieldValue(new DataBaseOpFieldValue("Campo", valor))`.
@@ -71,7 +71,7 @@ PrestoCloud-massive-insertion.exe -s URL/webapi -i INSTANCIA -u USUARIO -p CONTR
 
 ---
 
-# 📂 Estructura
+# Estructura
 
 ```
 PrestoCloud-massive-insertion
@@ -89,17 +89,17 @@ PrestoCloud-massive-insertion
 
 ---
 
-# 👨‍💻 Requisitos
+# Requisitos
 
 * .NET 8 SDK
-* Acceso a un servidor con **Presto Web API** (Presto Cloud)
+* Acceso a un servidor con el **Web API de Presto** (Presto Cloud)
 * Credenciales válidas con permiso para crear obras
 
 Dependencias NuGet: `CommandLineParser` 2.9.1 y `Newtonsoft.Json` 13.0.4.
 
 ---
 
-# 📄 Licencia
+# Licencia
 
 Publicado bajo **The Unlicense** (dominio público).
 Puedes adaptarlo y reutilizarlo según tus necesidades.
